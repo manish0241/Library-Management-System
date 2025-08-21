@@ -1,0 +1,74 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #948d96;
+  color: #222;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #706f6f;
+  padding: 10px 20px;
+}
+nav .logo {
+  font-size: 20px;
+  color: #93ed69;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: rgb(195, 228, 95);
+  font-size: 16px;
+}
+nav ul li a:hover {
+  color: #ffcc00;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #948d96;
+}
+header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background: #948d96;
+  box-shadow: 0 0 8px rgba(23, 147, 118, 0.1);
+}
+th, td {
+  border: 1px solid #333;
+  padding: 12px;
+  text-align: center;
+}
+th {
+  background: #333;
+  color: #948d96;
+}
+tr:nth-child(even) {
+  background: #948d96;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #535753;
+  color: rgb(206, 169, 132);
+  margin-top: 30px;
+}
